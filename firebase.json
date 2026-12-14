@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [".git", ".git/**", "**/.git/**", ".gitignore", "firebase.json", ".firebaserc", "**/.*", "**/node_modules/**", "*.log"],
+    "cleanUrls": true
+  }
+}
